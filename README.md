@@ -14,6 +14,28 @@ cp .tmux.conf ~/.tmux.conf
 tmux source-file ~/.tmux.conf
 ```
 
+### 셸 단축 명령어 설치 (선택)
+
+`~/.bashrc`에 아래 alias를 추가하면 `tm` / `ta` 명령어를 사용할 수 있습니다:
+
+```bash
+alias tm='tmux new-session -s'    # tm <name> : 새 세션 생성
+alias ta='tmux attach-session -t' # ta <name> : 세션에 연결
+```
+
+적용:
+
+```bash
+source ~/.bashrc
+```
+
+#### 사용 예시
+
+```bash
+tm work   # "work" 세션 생성
+ta work   # "work" 세션에 연결
+```
+
 ## 주요 설정
 
 | 설정 | 내용 |
